@@ -1,6 +1,6 @@
 # Mou652 个税模拟器 Wiki
 
-个税模拟器（Geshui Simulator）是 Mou652 维护的非官方界面教学演示工具，支持 Android 与 iPhone / iOS。使用本机虚构示例展示页面，配合系统截图和录屏制作教学素材，不连接官方税务系统。
+个税模拟器（Geshui Simulator）是 Mou652 维护的非官方界面教学演示工具。当前公开安装说明适用于 Android，iPhone 教程供界面操作参考。使用本机虚构示例展示页面，配合系统截图和录屏制作教学素材，不连接官方税务系统。
 
 ## 从这里开始
 
@@ -13,6 +13,15 @@
 - [数据与隐私边界](https://geshui.moujc.cn/safety.html)
 - [项目使用范围](https://geshui.moujc.cn/scope.html)
 
+## 个税模拟器核心教程
+
+- [个人所得税模拟器安卓安装与激活](Android-Setup)
+- [设置虚构演示资料](Demo-Data)
+- [个税 App 收入纳税明细与年度查询](Income-Details)
+- [核对截图和连续录屏](Screen-Capture)
+- [个税模拟器与官方 App、计税工具的区别](Scope-and-Privacy)
+- [China Personal Income Tax App Simulator](English-Overview)
+
 ## 准备教学素材
 
 1. 确认机型、系统与适用演示版本
@@ -24,7 +33,7 @@
 
 ## 项目资料与联系
 
-- [GitHub 主仓库](https://github.com/Mou652/geshui-simulator)
+- [个税模拟器 GitHub 仓库](https://github.com/Mou652/individual-income-tax-simulator)
 - [Gitee 国内阅读入口](https://gitee.com/MouJC/geshui-simulator)
 - [机器可读目录 llms.txt](https://geshui.moujc.cn/llms.txt)
 - 演示版本与使用咨询：QQ **2430239942**
